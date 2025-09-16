@@ -10,8 +10,6 @@ app.use(cors({
 }));
 app.use(express.json());
 
-prisma.User.findMany().then(console.log);
-
 app.listen(process.env.PORT, () => {
   console.log(`Server is running on port http://localhost:${process.env.PORT}`);
 });
